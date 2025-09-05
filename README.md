@@ -26,31 +26,34 @@ through a variety of included UX components.
 
 ---
 
-# Getting started with GraphCommerce
+# Getting started with  vivliothiki-GraphCommerce
 
 In this guide, you will set up a GraphCommerce app locally, allowing you to
 start building.
 
 ### Requirements
 
-- Install and use node 16/18: `nvm install 16` or `nvm use 16`
+- Install and use node 16/18: `nvm install 20` or `nvm use 20`
+
 - Install yarn: `corepack enable`
 
 ## Step 1: Create a GraphCommerce app
 
 ```bash
-git clone -b main --depth 1 https://github.com/graphcommerce-org/graphcommerce.git
 # Clone repository
+
+git clone https://github.com/vaggelisk/vivliothiki-graphcommerce
 ```
 
 ```bash
-mkdir my-project
 # Create project folder
+
+cd vivliothiki-graphcommerce
 ```
 
 ```bash
-cp -R graphcommerce/examples/magento-graphcms/. my-project && rm -rf graphcommerce && cd my-project
-# Copy example, delete repo, navigate to project folder
+nvm use 20
+
 ```
 
 ## Step 2: Configure API keys
@@ -61,18 +64,21 @@ cp -R graphcommerce/examples/magento-graphcms/. my-project && rm -rf graphcommer
 ## Step 3: Start the app
 
 ```bash
-yarn
 # Install the dependencies
+
+npx yarn
 ```
 
 ```bash
-yarn codegen
 # Converts all .graphql files to typescript files
+
+npx yarn codegen
 ```
 
 ```bash
-yarn dev
 # Run the app
+
+npx yarn dev
 ```
 
 ---
